@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAWIA - OcuVision AI | Diagnóstico de Retina Asistido por Inteligencia Artificial</title>
+  <meta name="description"
+    content="Revolucione su clínica oftalmológica con NAWIA OcuVision AI. Triaje automatizado, pre-diagnósticos de patologías de retina en 3 segundos y gestión clínica integral.">
+  <meta name="keywords"
+    content="oftalmología, inteligencia artificial, diagnóstico médico, retina, glaucoma, catarata, gestión clínica, expediente médico digital">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%230284c7%22 stroke-width=%222%22><circle cx=%2212%22 cy=%2212%22 r=%224.5%22/><path d=%22M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z%22/></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Intro Brand Splash Section -->
+  <section class="intro-splash" id="inicio">
+    <div class="intro-bg-glow"></div>
+    <div class="intro-content">
+      <div class="intro-logo-wrapper">
+        <svg class="intro-logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+        </svg>
+        <div class="intro-logo-glow"></div>
+      </div>
+      <h1 class="intro-title">NAWIA <span class="intro-accent">OcuVision AI</span></h1>
+      <p class="intro-subtitle">Plataforma clínica integral & pre-diagnóstico de retina asistido por IA</p>
+      
+      <a href="#home" class="scroll-indicator">
+        <span class="scroll-text">Desplácese para explorar</span>
+        <svg class="scroll-arrow" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <polyline points="19 12 12 19 5 12"></polyline>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2.5">
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+        </svg>
+        <span class="logo-text">NAWIA <span class="logo-accent">OcuVision AI</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#caracteristicas" class="nav-link">Características</a>
+        <a href="#simulador" class="nav-link">Simulador IA</a>
+        <a href="#beneficios" class="nav-link">Beneficios</a>
+        <a href="#calculadora" class="nav-link">Calculadora ROI</a>
+        <a href="#faq" class="nav-link">Preguntas Frecuentes</a>
+        <a href="#contacto" class="btn btn-primary btn-nav">Solicitar Demo</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge-hero">
+          <span class="badge-dot"></span>
+          <span>Tecnología Médica de Vanguardia</span>
+        </div>
+        <h1 class="hero-title">El futuro del diagnóstico ocular y la gestión clínica, hoy.</h1>
+        <p class="hero-subtitle">NAWIA OcuVision AI combina la potencia de la Inteligencia Artificial para la detección
+          temprana de patologías retinales con una plataforma clínica integral que optimiza sus flujos de trabajo.</p>
+        <div class="hero-actions">
+          <a href="#simulador" class="btn btn-primary">Probar Simulador de IA</a>
+          <a href="#caracteristicas" class="btn btn-secondary">Ver Características</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">Beta</span>
+            <span class="stat-label">Modelo en Entrenamiento</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">&lt; 3s</span>
+            <span class="stat-label">Tiempo de Análisis</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">40%</span>
+            <span class="stat-label">Ahorro en Triaje Clínico</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glass-card visual-card">
+          <div class="scanner-container">
+            <!-- SVG Eye Scanner Simulation -->
+            <svg class="scanner-eye-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+              <!-- Grid lines -->
+              <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(2, 132, 199, 0.05)" stroke-width="1" />
+              <circle cx="100" cy="100" r="60" fill="none" stroke="rgba(2, 132, 199, 0.08)" stroke-width="1" />
+              <circle cx="100" cy="100" r="30" fill="none" stroke="rgba(2, 132, 199, 0.12)" stroke-width="1" />
+              <line x1="100" y1="5" x2="100" y2="195" stroke="rgba(2, 132, 199, 0.08)" stroke-width="1" />
+              <line x1="5" y1="100" x2="195" y2="100" stroke="rgba(2, 132, 199, 0.08)" stroke-width="1" />
+
+              <!-- Retinal Blood Vessels (Abstract representation) -->
+              <path
+                d="M100 100 Q 120 70, 150 60 T 180 50 M100 100 Q 80 120, 50 140 T 20 160 M100 100 Q 130 110, 160 130 T 170 160 M100 100 Q 70 80, 40 60 T 10 30"
+                fill="none" stroke="var(--color-info)" stroke-width="1.5" opacity="0.6" stroke-linecap="round" />
+              <path d="M100 100 Q 110 85, 130 95 M100 100 Q 85 95, 75 75 M100 100 Q 115 115, 125 135" fill="none"
+                stroke="var(--color-danger)" stroke-width="1" opacity="0.5" stroke-linecap="round" />
+
+              <!-- Optic Disc -->
+              <circle cx="100" cy="100" r="16" fill="rgba(251, 191, 36, 0.2)" stroke="var(--color-warning)"
+                stroke-width="2" />
+              <circle cx="100" cy="100" r="8" fill="rgba(251, 191, 36, 0.4)" />
+
+              <!-- Scanning laser line -->
+              <line class="scanner-laser" x1="5" y1="100" x2="195" y2="100" stroke="rgba(2, 132, 199, 0.8)"
+                stroke-width="2.5" />
+
+              <!-- Overlay scanner pulse -->
+              <circle class="scanner-pulse" cx="100" cy="100" r="1" fill="none" stroke="var(--accent-color)"
+                stroke-width="2" />
+            </svg>
+
+            <div class="scanner-hud">
+              <div class="hud-item top-left">SYS_OK: 99.8%</div>
+              <div class="hud-item top-right">AI_SCAN: ACTIVE</div>
+              <div class="hud-item bottom-left">FPS: 60 // 3.12ms</div>
+              <div class="hud-item bottom-right">PATIENT: ID_48192</div>
+            </div>
+          </div>
+
+          <div class="visual-feedback">
+            <div class="feedback-icon success">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="feedback-text">
+              <div class="feedback-title">Análisis de Glaucoma Completado</div>
+              <div class="feedback-meta">Confianza: 99.1% · Negativo (Saludable)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features Section -->
+  <section class="features" id="caracteristicas">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tecnología diseñada para optimizar su consulta</h2>
+        <p class="section-subtitle">OcuVision AI unifica herramientas clínicas y tecnología predictiva en una plataforma
+          única y fácil de utilizar.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="glass-card feature-card">
+          <div class="feature-icon bg-sky">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2 2 7"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Diagnóstico Predictivo IA</h3>
+          <p class="feature-card-desc">Detección automática de Glaucoma, Cataratas, Retinopatía Diabética, Degeneración
+            Macular y Retinopatía Hipertensiva a partir de fotos de fondo de ojo en segundos.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="glass-card feature-card">
+          <div class="feature-icon bg-emerald">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Historial Clínico Unificado</h3>
+          <p class="feature-card-desc">Historial cronológico completo que fusiona las citas de consulta física, recetas
+            cargadas, triajes previos y reportes de escaneos de IA en una sola línea de tiempo.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="glass-card feature-card">
+          <div class="feature-icon bg-violet">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path>
+              <circle cx="12" cy="12" r="1.5"></circle>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+              </path>
+              <path d="M2 12h20"></path>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Parámetros OD / OI Separados</h3>
+          <p class="feature-card-desc">Seguimiento detallado de medidas oftálmicas clave (agudeza visual, presión
+            intraocular, refracción) en paneles separados y limpios para el Ojo Derecho y Ojo Izquierdo.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="glass-card feature-card">
+          <div class="feature-icon bg-amber">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Gestión de Citas y Caja</h3>
+          <p class="feature-card-desc">Agenda clínica para el personal asistente con estados de triaje integrados y
+            módulo de facturación para controlar ingresos por Efectivo, Tarjeta y Transferencia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive AI Simulator Section -->
+  <section class="simulator-section" id="simulador">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-bold">Demostración en Vivo</span>
+        <h2 class="section-title">Pruebe el poder de la Inteligencia Artificial</h2>
+        <p class="section-subtitle">Seleccione una muestra de retina para simular cómo nuestro algoritmo realiza un
+          pre-diagnóstico y genera un reporte clínico.</p>
+      </div>
+
+      <div class="simulator-grid">
+        <!-- Control Panel (Left) -->
+        <div class="glass-card simulator-controls">
+          <h3 class="panel-title">1. Seleccione una retina para analizar</h3>
+          <p class="panel-desc">Haga clic en una de las tres muestras reales para cargarla en el simulador clínico.</p>
+
+          <div class="retina-samples">
+            <button class="retina-btn active" id="btn-sample-glaucoma" data-sample="glaucoma">
+              <div class="sample-img-container">
+                <svg viewBox="0 0 100 100" class="sample-svg bg-glaucoma">
+                  <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="1" />
+                  <!-- Cupping of optic nerve (Glaucoma signs) -->
+                  <ellipse cx="50" cy="50" rx="20" ry="18" fill="rgba(251, 191, 36, 0.4)" stroke="var(--color-warning)"
+                    stroke-width="1.5" />
+                  <circle cx="50" cy="50" r="8" fill="#ffffff" opacity="0.7" />
+                  <!-- Thin blood vessels -->
+                  <path d="M50 50 Q 60 30, 80 20 M50 50 Q 40 70, 20 80 M50 50 Q 70 60, 90 70 M50 50 Q 30 35, 15 25"
+                    fill="none" stroke="var(--color-danger)" stroke-width="0.8" opacity="0.6" />
+                </svg>
+              </div>
+              <div class="sample-info">
+                <span class="sample-name">Retina Sospechosa A</span>
+                <span class="sample-meta">Presión intraocular elevada</span>
+              </div>
+            </button>
+
+            <button class="retina-btn" id="btn-sample-catarata" data-sample="catarata">
+              <div class="sample-img-container">
+                <svg viewBox="0 0 100 100" class="sample-svg bg-catarata">
+                  <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="1" />
+                  <!-- Hazy/cloudy representation -->
+                  <circle cx="50" cy="50" r="30" fill="rgba(241, 245, 249, 0.8)" filter="blur(2px)" />
+                  <circle cx="50" cy="50" r="12" fill="rgba(251, 191, 36, 0.2)" />
+                  <path d="M50 50 Q 65 40, 85 45 M50 50 Q 35 60, 15 65" fill="none" stroke="rgba(239, 68, 68, 0.3)"
+                    stroke-width="1" />
+                </svg>
+              </div>
+              <div class="sample-info">
+                <span class="sample-name">Retina Sospechosa B</span>
+                <span class="sample-meta">Opacidad del cristalino</span>
+              </div>
+            </button>
+
+            <button class="retina-btn" id="btn-sample-normal" data-sample="normal">
+              <div class="sample-img-container">
+                <svg viewBox="0 0 100 100" class="sample-svg bg-normal">
+                  <circle cx="50" cy="50" r="45" fill="none" stroke="#e2e8f0" stroke-width="1" />
+                  <!-- Normal healthy disc and vessels -->
+                  <circle cx="50" cy="50" r="10" fill="rgba(251, 191, 36, 0.3)" stroke="rgba(251, 191, 36, 0.6)"
+                    stroke-width="1" />
+                  <path d="M50 50 Q 65 35, 90 25 M50 50 Q 35 65, 10 75 M50 50 Q 70 50, 85 65 M50 50 Q 30 30, 20 15"
+                    fill="none" stroke="var(--color-danger)" stroke-width="1.2" opacity="0.8" />
+                </svg>
+              </div>
+              <div class="sample-info">
+                <span class="sample-name">Retina Saludable C</span>
+                <span class="sample-meta">Examen preventivo estándar</span>
+              </div>
+            </button>
+          </div>
+
+          <button class="btn btn-primary w-full btn-scan" id="btn-start-scan">
+            <svg class="icon-spin-scan" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+            </svg>
+            <span>Iniciar Escaneo Inteligente</span>
+          </button>
+        </div>
+
+        <!-- Viewer Panel (Right) -->
+        <div class="glass-card simulator-viewer">
+          <div class="viewer-header">
+            <span class="viewer-title">Monitor de Escaneo OcuVision v4.0</span>
+            <span class="viewer-status-badge offline" id="viewer-status">En espera</span>
+          </div>
+
+          <!-- Screen area -->
+          <div class="viewer-screen">
+            <!-- Simulated Scanning Retinal Scan -->
+            <div class="retina-scan-wrapper">
+              <svg class="active-scan-svg" id="active-scan-svg" viewBox="0 0 200 200">
+                <!-- Inner grid -->
+                <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1"
+                  stroke-dasharray="2 2" />
+                <circle cx="100" cy="100" r="50" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1"
+                  stroke-dasharray="2 2" />
+                <!-- Will be dynamically updated/animated via JS -->
+                <g id="svg-scan-content"></g>
+                <!-- Laser line that moves -->
+                <line class="scan-laser-line hidden" id="scan-laser-line" x1="15" y1="20" x2="185" y2="20"
+                  stroke="rgba(2, 132, 199, 0.85)" stroke-width="3" />
+              </svg>
+
+              <!-- Loader overlay -->
+              <div class="scan-loader hidden" id="scan-loader">
+                <div class="spinner"></div>
+                <div class="loader-text">Analizando capas de la retina...</div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" id="progress-bar-fill"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Analysis Report Overlay (hidden initially, shown after scan completes) -->
+            <div class="analysis-report hidden" id="analysis-report">
+              <div class="report-header">
+                <div class="report-badge" id="report-badge">Diagnóstico</div>
+                <div class="report-time" id="report-time">3.1s</div>
+              </div>
+
+              <div class="report-body">
+                <h4 class="report-heading" id="report-heading">Detección de Glaucoma Clínico</h4>
+                <p class="report-desc" id="report-desc">Se observa un ahuecamiento del nervio óptico con una relación
+                  copa-disco (C/D) de 0.72. Se recomienda evaluación de campimetría visual y tonometría.</p>
+
+                <div class="metric-row">
+                  <div class="metric-col">
+                    <span class="metric-lbl">Confianza IA</span>
+                    <span class="metric-val text-accent" id="report-confidence">97.8%</span>
+                  </div>
+                  <div class="metric-col">
+                    <span class="metric-lbl">Urgencia</span>
+                    <span class="metric-val text-danger" id="report-urgency">Alta</span>
+                  </div>
+                </div>
+
+                <div class="doctor-validation-box">
+                  <div class="doc-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="2">
+                      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                  </div>
+                  <span class="doc-validation-text">Validación por el especialista recomendada dentro del expediente
+                    clínico.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROI Interactive Calculator Section -->
+  <section class="calculator-section" id="calculadora">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag font-bold">Herramienta de Negocios</span>
+        <h2 class="section-title">Calcule su Retorno de Inversión (ROI)</h2>
+        <p class="section-subtitle">Descubra cuánto tiempo de triaje clínico y dinero puede ahorrar mensualmente
+          integrando NAWIA en su flujo operativo de salud visual.</p>
+      </div>
+
+      <div class="calculator-grid">
+        <!-- Inputs (Left) -->
+        <div class="glass-card calculator-inputs">
+          <h3 class="panel-title">Métricas de su Clínica</h3>
+          <p class="panel-desc">Ajuste los valores reales para estimar su ahorro potencial.</p>
+
+          <div class="input-group">
+            <div class="label-row">
+              <label for="range-patients">Pacientes atendidos por día:</label>
+              <span class="range-value" id="val-patients">25</span>
+            </div>
+            <input type="range" id="range-patients" min="5" max="150" step="5" value="25" class="slider">
+          </div>
+
+          <div class="input-group">
+            <div class="label-row">
+              <label for="range-price">Costo promedio de consulta (S/.):</label>
+              <span class="range-value" id="val-price">S/. 80</span>
+            </div>
+            <input type="range" id="range-price" min="30" max="300" step="10" value="80" class="slider">
+          </div>
+
+          <div class="input-group">
+            <div class="label-row">
+              <label for="range-time">Tiempo actual de triaje (min/paciente):</label>
+              <span class="range-value" id="val-time">15 min</span>
+            </div>
+            <input type="range" id="range-time" min="5" max="45" step="1" value="15" class="slider">
+          </div>
+        </div>
+
+        <!-- Results (Right) -->
+        <div class="glass-card calculator-results">
+          <h3 class="panel-title text-center">Resultados de Optimización Estimados</h3>
+
+          <div class="results-grid">
+            <div class="result-card bg-sky-light">
+              <span class="result-label">Horas de Triaje Ahorradas / Mes</span>
+              <span class="result-big-val text-accent" id="res-hours">150 hrs</span>
+              <span class="result-desc">Tiempo liberado para el personal de enfermería.</span>
+            </div>
+
+            <div class="result-card bg-emerald-light">
+              <span class="result-label">Ingresos Adicionales Proyectados</span>
+              <span class="result-big-val text-success" id="res-money">S/. 4,800</span>
+              <span class="result-desc">Al triar más rápido, puede atender más pacientes al día.</span>
+            </div>
+          </div>
+
+          <div class="roi-summary">
+            <div class="roi-summary-header">
+              <span>Eficiencia de triaje incrementada en:</span>
+              <span class="text-success font-bold" id="res-percent">73.3%</span>
+            </div>
+            <div class="roi-progress-track">
+              <div class="roi-progress-fill" id="roi-progress-fill" style="width: 73.3%"></div>
+            </div>
+          </div>
+
+          <div class="text-center mt-6">
+            <a href="#contacto" class="btn btn-primary w-full">Adquirir Licencia del Sistema</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits" id="beneficios">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Beneficios para todo su ecosistema clínico</h2>
+        <p class="section-subtitle">Diseñado rigurosamente para alinear el éxito financiero de la administración con la
+          precisión médica del oftalmólogo.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- Benefit Card 1 -->
+        <div class="glass-card benefit-card">
+          <div class="benefit-img-placeholder bg-gradient-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18"></path>
+              <path d="M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1H3"></path>
+              <path d="M19 21V11H5v10"></path>
+              <path d="M9 21v-4a2 2 0 0 1 4 0v4"></path>
+            </svg>
+          </div>
+          <h3 class="benefit-title">Para Administradores y Clínicas</h3>
+          <ul class="benefit-list">
+            <li><span class="check-bullet">✓</span> <span><strong>Cero Papel:</strong> Digitalización total de historias
+                clínicas oftálmicas.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Control Financiero:</strong> Supervisión de caja
+                diaria por diferentes métodos de pago.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Optimización de Staff:</strong> Reduce carga
+                administrativa a los asistentes.</span></li>
+          </ul>
+        </div>
+
+        <!-- Benefit Card 2 -->
+        <div class="glass-card benefit-card">
+          <div class="benefit-img-placeholder bg-gradient-green">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.8 8H2.4A2.4 2.4 0 0 0 0 10.4v3.2A2.4 2.4 0 0 0 2.4 16h2.4"></path>
+              <path
+                d="M10 5.4a2.4 2.4 0 0 1 2.4-2.4h3.2a2.4 2.4 0 0 1 2.4 2.4v13.2a2.4 2.4 0 0 1-2.4 2.4h-3.2a2.4 2.4 0 0 1-2.4-2.4V5.4z">
+              </path>
+              <path d="M10 9h8"></path>
+              <path d="M10 15h8"></path>
+            </svg>
+          </div>
+          <h3 class="benefit-title">Para Médicos y Especialistas</h3>
+          <ul class="benefit-list">
+            <li><span class="check-bullet">✓</span> <span><strong>Apoyo al Diagnóstico:</strong> Inferencia de IA como
+                segunda opinión con métricas.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Visualización de Parámetros:</strong> Gráficos de
+                tendencias históricos de agudeza visual.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Fácil Asociación:</strong> Controle qué asistente
+                realizó el triaje del paciente.</span></li>
+          </ul>
+        </div>
+
+        <!-- Benefit Card 3 -->
+        <div class="glass-card benefit-card">
+          <div class="benefit-img-placeholder bg-gradient-orange">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="benefit-title">Para los Pacientes</h3>
+          <ul class="benefit-list">
+            <li><span class="check-bullet">✓</span> <span><strong>Menor Tiempo de Espera:</strong> Procesamiento de
+                triaje simplificado.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Diagnóstico Preventivo:</strong> Identificación de
+                anomalías antes de que afecten la visión.</span></li>
+            <li><span class="check-bullet">✓</span> <span><strong>Recetas Claras:</strong> Historial digital de
+                prescripciones de lentes y fármacos.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordions) -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <p class="section-subtitle">Resolvemos sus dudas técnicas y operativas sobre la adopción del sistema NAWIA
+          OcuVision AI.</p>
+      </div>
+
+      <div class="faq-accordion-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>¿Qué tan confiable es la Inteligencia Artificial del sistema?</span>
+            <span class="faq-icon-arrow">+</span>
+          </button>
+          <div class="faq-content">
+            <p>Nuestros modelos de Inteligencia Artificial se encuentran actualmente en una fase activa de entrenamiento. Debido a esto, su nivel de confianza actual no es tan alto y las sugerencias diagnósticas deben ser tomadas con precaución profesional. Sin embargo, el sistema está diseñado bajo un modelo de aprendizaje continuo: con el paso del tiempo, el procesamiento de más datos clínicos y la retroalimentación constante de especialistas, la precisión y la confiabilidad del modelo mejorarán de manera significativa.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>¿Requiere conexión a internet constante para funcionar?</span>
+            <span class="faq-icon-arrow">+</span>
+          </button>
+          <div class="faq-content">
+            <p>Sí. NAWIA opera bajo una infraestructura SaaS en la nube segura conectada a Supabase. Esto permite que el
+              personal asistente desde el triaje cargue datos y los médicos puedan consultarlos instantáneamente desde
+              cualquier dispositivo (tablet, laptop) con su propia sesión activa.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>¿Cómo se maneja la privacidad de las imágenes de retina y datos médicos?</span>
+            <span class="faq-icon-arrow">+</span>
+          </button>
+          <div class="faq-content">
+            <p>La seguridad y privacidad son críticas para nosotros. Todos los datos de los pacientes e imágenes
+              cargadas en el sistema son encriptados en tránsito (SSL/TLS) y en reposo. El sistema está diseñado
+              respetando las normas de protección de datos médicos y cuenta con control de roles estrictos (médicos,
+              asistentes, enfermeros y pacientes) para que cada usuario acceda únicamente a la información permitida.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-trigger">
+            <span>¿Es compatible con cualquier tipo de cámara retinal (retinógrafo)?</span>
+            <span class="faq-icon-arrow">+</span>
+          </button>
+          <div class="faq-content">
+            <p>Sí, NAWIA es agnóstico del hardware. Solo requiere que cargue la imagen fotográfica generada por su
+              retinógrafo (en formato JPG, PNG o WebP) a la ficha del paciente. El sistema procesará la imagen
+              automáticamente sin importar la marca o modelo de la cámara.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form / CTA Section -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="glass-card contact-card">
+        <div class="contact-grid">
+          <div class="contact-info-block">
+            <h2 class="contact-title">¿Listo para transformar su práctica clínica?</h2>
+            <p class="contact-desc">Hable con uno de nuestros asesores técnicos para instalar una versión de prueba
+              personalizada en su clínica oftálmica.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                <span>+51 987609090</span>
+              </div>
+              <div class="contact-detail-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>mothcode5@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-block">
+            <form id="form-demo" class="contact-form"
+              onsubmit="event.preventDefault(); alert('¡Gracias! Su solicitud de demo ha sido recibida. Nos contactaremos a la brevedad.');">
+              <div class="form-group">
+                <label for="input-name">Nombre Completo</label>
+                <input type="text" id="input-name" required placeholder="Dr(a). Nombre y Apellido">
+              </div>
+
+              <div class="form-group">
+                <label for="input-email">Correo Electrónico</label>
+                <input type="email" id="input-email" required placeholder="doctor@clinica.com">
+              </div>
+
+              <div class="form-group">
+                <label for="input-phone">Número de Celular</label>
+                <input type="tel" id="input-phone" required placeholder="987654321">
+              </div>
+
+              <div class="form-group">
+                <label for="input-clinic">Nombre de la Clínica / Consultorio</label>
+                <input type="text" id="input-clinic" placeholder="Clínica Visual Oculistas">
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full">Enviar Solicitud</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+          </svg>
+          <span class="logo-text">NAWIA <span class="logo-accent">OcuVision AI</span></span>
+        </div>
+        <p class="footer-brand-desc">Integrando Inteligencia Artificial en el cuidado ocular para prevenir la ceguera y
+          eficientar la práctica médica en toda Latinoamérica.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 NAWIA OcuVision AI. Todos los derechos reservados. Desarrollado para clínicas del futuro.</p>
+        <div class="footer-links">
+          <a href="#">Términos de Servicio</a>
+          <a href="#">Política de Privacidad</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+
+</html>
